@@ -8,7 +8,7 @@ Welcome to the Implementation-of-PI-like-PERT-algorithm-in-ns-3 wiki!
 * Completed the setting up a GitHub repo for this project.
 * Gone through "getting started" of ns-3
 
-## Week 1 (September 16 - 22/2018)
+## Week 2 (September 16 - 22/2018)
 
  * Read PIE RFC 8033 for better understand PI
  * Clone ns-3 module in our repository for assigment 
