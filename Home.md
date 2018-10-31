@@ -10,7 +10,7 @@ Welcome to the Implementation-of-PI-like-PERT-algorithm-in-ns-3 wiki!
 
 ## Week 2 (September 16 - 22/2018)
 
-* Read PIE RFC 8033 for better understand PI
+* Read PIE RFC 8033 to better understand PI
 * Clone ns-3 module in our repository for assignment.
  
 ## Week 3 (September 23 - 30/2018)
@@ -19,7 +19,7 @@ Welcome to the Implementation-of-PI-like-PERT-algorithm-in-ns-3 wiki!
 
 ## Week 4 (October 1 - 7/2018)
 
-* Get the RED like PERT code of NS2 from summit sir
+* Get the RED like PERT code of NS2
 * Read RED like PERT IN NS2
 
 ## Week 5 (October 8 - 14/2018)
@@ -32,4 +32,4 @@ Welcome to the Implementation-of-PI-like-PERT-algorithm-in-ns-3 wiki!
 
 ## Week 7 (October 22 - 29/2018)
 
-* Making the sudeo code of the PERT Function of NS2 to get maped in NS3
+* Making the pseudo code of the PERT Function of NS2 to get maped in NS3
