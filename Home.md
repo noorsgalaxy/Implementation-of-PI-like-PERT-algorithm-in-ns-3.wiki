@@ -33,3 +33,15 @@ Welcome to the Implementation-of-PI-like-PERT-algorithm-in-ns-3 wiki!
 ## Week 7 (October 22 - 29/2018)
 
 * Making the pseudo code of the PERT Function of NS2 to get maped in NS3
+
+## Week 8 (October 29 - September 4/2018)
+
+* Starting coding of the tcp-pert-red.h (headerfile)
+* starting coding of the tcp-pert-red.cc
+
+## Week 7 (September 5 - 11/2018) 
+
+* makes graphs and try to analysis of graphs
+* build tcp-pert-pe.cc
+
+
